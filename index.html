@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BASIRA – IQField Planner PRO (Online)</title>
+<link rel="stylesheet" href="styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="logo.png" class="logo" alt="logo">
+    <div>
+      <h1>BASIRA – IQField Planner PRO</h1>
+      <p class="subtitle">تحليل احترافي لملفات الحقول (PDF/Excel/صور) مع توصيات مخصصة</p>
+    </div>
+  </div>
+  <div class="lang-switch">
+    <button id="btn-ar" class="active">عربي</button>
+    <button id="btn-en">English</button>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2 class="i18n" data-ar="رفع الملفات" data-en="Upload Files">رفع الملفات</h2>
+    <p class="help i18n" data-ar="اختر ملفات وسيتم إرسالها إلى المعالج الآمن وإرجاع التوصيات فورًا." data-en="Pick files; they are sent to the secure analyzer and recommendations are returned.">
+      اختر ملفات وسيتم إرسالها إلى المعالج الآمن وإرجاع التوصيات فورًا.
+    </p>
+
+    <label class="apiurl">
+      <span class="i18n" data-ar="رابط الـ API" data-en="API URL">رابط الـ API</span>
+      <input id="api-url" type="text" placeholder="https://YOUR-API-DOMAIN/api/analyze" />
+    </label>
+
+    <input id="file-input" type="file" multiple />
+    <div class="actions">
+      <button id="analyze" class="primary i18n" data-ar="تحليل" data-en="Analyze">تحليل</button>
+      <button id="clear" class="i18n" data-ar="مسح" data-en="Clear">مسح</button>
+    </div>
+    <div id="status"></div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3 class="i18n" data-ar="النص المستخرج" data-en="Extracted Text">النص المستخرج</h3>
+      <textarea id="extracted" rows="12" placeholder="..."></textarea>
+    </div>
+    <div class="card">
+      <h3 class="i18n" data-ar="التوصيات" data-en="Recommendations">التوصيات</h3>
+      <ul id="recs"></ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2025 BASIRA – IQField Planner PRO</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
